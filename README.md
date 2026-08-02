@@ -1,44 +1,44 @@
-# Analise_Algoritmos_Union_Find
+# Union-Find Algorithms Analysis
 
-Implementação e análise da estrutura de dados **Union‑Find (Disjoint Set)** em Java, com foco em complexidade e desempenho.
+Java implementation and analysis of the **Union-Find (Disjoint Set)** data structure, with a focus on time complexity and performance.
 
-## Objetivo
+## Purpose
 
-Compreender diferentes implementações de Union‑Find e comparar a sua complexidade temporal e desempenho prático.
+The goal of this project is to understand different implementations of Union-Find and compare their theoretical and empirical performance.
 
-## Funcionalidades
+## Features
 
-- Implementações de:
-  - Quick‑Find
-  - Quick‑Union
-  - Weighted Quick‑Union (com ou sem path compression, se aplicável)
-- Operações básicas:
-  - `union(p, q)` – junta dois conjuntos
-  - `connected(p, q)` – verifica se dois elementos estão no mesmo conjunto
-- Testes simples para comparar o número de operações e tempo de execução entre implementações
+- Multiple implementations:
+  - Quick-Find
+  - Quick-Union
+  - Weighted Quick-Union (and path compression, if implemented)
+- Core operations:
+  - `union(p, q)` – joins two sets
+  - `connected(p, q)` – checks whether two elements belong to the same set
+- Simple test cases to compare the number of operations and execution time across implementations
 
-## Tecnologias
+## Technologies
 
-- Linguagem: Java
-- Ferramentas: IntelliJ IDEA (ou outra IDE Java), Git, GitHub
+- Language: Java
+- Tools: IntelliJ IDEA (or any Java IDE), Git, GitHub
 
-## Como executar
+## How to Run
 
-1. Garante que tens o **Java 17** (ou versão compatível) instalado.
-2. Clona o repositório:
+1. Make sure you have **Java 17** (or a compatible version) installed.
+2. Clone the repository:
    ```bash
    git clone https://github.com/Martim-Lopes/Analise_Algoritmos_Union_Find.git
    cd Analise_Algoritmos_Union_Find
    ```
-3. Abre o projeto na tua IDE ou compila via terminal:
+3. Open the project in your IDE or compile via terminal:
    ```bash
-   javac src/...  # ajusta ao teu package/estrutura
-   java ...       # classe principal
+   javac src/...  # adjust to your package/structure
+   java ...       # main class
    ```
-4. Executa os testes ou a classe `main` para ver comparações entre as diferentes implementações.
+4. Run the `main` class or the provided tests to compare the different implementations.
 
-## O que aprendi
+## What I Learned
 
-- Como a estrutura Union‑Find funciona internamente
-- Impacto de otimizações (peso, path compression) na complexidade
-- Prática de Java, Git e organização de projetos de algoritmos
+- How Union-Find works internally and when it should be used
+- How optimizations (weighting, path compression) affect time complexity
+- Practical experience with Java, Git and structuring algorithm projects
